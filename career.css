@@ -1,0 +1,412 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+
+
+.navbar {
+    display: flex;
+    flex-wrap: wrap;
+    width: 1440px;
+    height: 95px;
+    justify-content: space-around;
+    align-items: center;
+    border: 1px solid black;
+}
+
+.navLeft {
+    display: flex;
+    flex-wrap: wrap;
+    height: 41px;
+
+    gap: 50px;
+    align-items: center;
+}
+
+.navLeft div a {
+    text-decoration: none;
+
+}
+
+.logo img {
+    width: 37px;
+    height: 35px;
+}
+
+
+
+.home a,
+.team a,
+.about a,
+.techPartner a,
+.ourProjects a,
+.ourServices a,
+.career a,
+.blog a {
+    color: black;
+}
+
+
+.navRight {
+    display: flex;
+    width: 127px;
+    height: 45px;
+    gap: 8px;
+    padding: 12px 24px 12px 24px;
+
+    align-items: center;
+    border-radius: 6px;
+
+    color: white;
+    background-color: #dc2316;
+}
+
+.careerfirst-section {
+  position: relative;
+  background-image: url("Assets/Rectangle42.png");
+  background-size: cover;
+  background-position: center;
+  color: white;
+  text-align: center;
+  padding: 50px 20px;
+  height: 324px;
+  width: 1440px;
+  opacity: 90%;
+}
+.careerfirst-section::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.75);
+  z-index: 0;
+}
+.careerfirst-section > * {
+  position: relative;
+  z-index: 1;
+}
+.careerfirst-section h1 {
+  font-weight: 600;
+  font-family: "Be Vietnam Pro", sans-serif;
+  font-size: 40px;
+  margin-top: 0;
+
+  justify-content: center;
+}
+.careerfirst-section p {
+  font-weight: 400;
+  font-family: "Be Vietnam Pro", sans-serif;
+  font-size: 18px;
+  line-height: 23px;
+  word-spacing: 1px;
+  max-width: 1400px;
+  margin-left: auto;
+  margin-right: auto;
+  white-space: normal;
+  height: 90px;
+}
+
+/* ========== Second Section ========== */
+.careersecond-section {
+  width: 1440px;
+  background: #191919;
+  color: #fff;
+  margin-top: 70px;
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.careersecond-section h2 {
+  font-size: 40px;
+  font-family: "Be Vietnam Pro", sans-serif;
+  font-weight: 600;
+  margin-top: 1px;
+}
+
+.careersecond-section p {
+  font-size: 18px;
+  line-height: 28px;
+  font-family: "Be Vietnam Pro", sans-serif;
+  font-weight: 400;
+  color: #fff;
+  width: 1440px;
+  margin-left: 70px;
+  margin-bottom: 50px;
+}
+
+.careersecond-boxes {
+  display: flex;
+  gap: 52px;
+  width: 1300px;
+  margin-left: 50px;
+  justify-content: space-between;
+}
+
+.hiringbox {
+  background: transparent;
+  border: 0.76px solid #fff;
+  width: 218px;
+  padding: 18.36px;
+  gap: 24.48px;
+  border-radius: 4px;
+  transition: 0.3s;
+  display: flex;
+}
+
+.hiringbox:hover {
+  transform: translateY(-5px);
+  box-shadow: 0px 6px 15px rgba(0, 0, 0, 0.15);
+}
+
+.hiringbox img {
+  width: 48.96px;
+  height: 48.96px;
+  margin-left: 3px;
+  margin-top: 5px;
+  background-color: #dc2316;
+}
+
+.hiringbox h3 {
+  font-size: 15px;
+  font-family: "Inter", sans-serif;
+  font-weight: 400;
+  color: #fff;
+  width: 113px;
+  text-align: left;
+  height: 18px;
+  padding: 1px;
+}
+
+/* ========== Third Section ========== */
+.careerthird-section {
+  display: grid;
+  grid-template-columns: 1fr 1.5fr;
+  max-width: 1300px;
+  max-height: 640px;
+  margin: 40px 70px;
+  border-radius: 10px;
+  border: 1px solid #191919;
+  font-family: "Be Vietnam Pro", sans-serif;
+  overflow: hidden;
+  margin-right: 10px;
+  margin-top: 70px;
+  margin-bottom: 70px;
+}
+
+.careerthird-left img {
+  max-width: 529px;
+}
+
+.careerthird-right {
+  background: #fff;
+  padding: 40px;
+}
+
+.careerthird-right h2 {
+  font-size: 34px;
+  font-weight: 700;
+  line-height: 47px;
+  margin-bottom: 30px;
+}
+
+form {
+  display: flex;
+  gap: 20px;
+  flex-direction: column;
+}
+
+.careerthird-row {
+  display: grid;
+  gap: 20px;
+  grid-template-columns: 1fr 1fr;
+}
+
+.careerthird-group {
+  display: flex;
+  gap: 8px;
+  flex-direction: column;
+}
+
+label {
+  font-size: 14px;
+  color: #111;
+  font-weight: 600;
+}
+
+input,
+select,
+textarea {
+  padding: 12px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 15px;
+}
+
+.phone-input {
+  display: flex;
+}
+
+.phone-input select {
+  border-right: none;
+  width: 80px;
+  border-radius: 6px 0 0 6px;
+}
+
+.phone-input input {
+  flex: 1;
+  border-radius: 0 6px 6px 0;
+}
+
+textarea {
+  resize: none;
+  height: 100px;
+}
+
+button {
+  align-self: flex-start;
+  border: 1.5px solid #111;
+  background: #fff;
+  padding: 12px 20px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #111;
+  color: #fff;
+}
+
+
+.footer {
+    display: flex;
+    align-items: center;
+    width: 1440px;
+    height: 450px;
+    background-color: rgba(25, 25, 25, 1);
+
+    margin-top: 70px;
+}
+
+.footerBrief {
+    display: flex;
+    flex-wrap: wrap;
+    width: 1300px;
+    height: 332px;
+
+    gap: 50px;
+    margin-left: 70px;
+    color: #ffffff;
+}
+
+
+.footerDetails {
+    display: flex;
+    width: 1300px;
+    height: 260px;
+    justify-content: space-between;
+
+}
+
+.footerLogoAndContact {
+    width: 373px;
+    height: 100%;
+
+}
+
+.footerLogo img {
+    width: 68.16px;
+    height: 66px;
+
+}
+
+.contactAndAddress {
+    display: flex;
+    flex-direction: column;
+    width: 304px;
+    height: 148px;
+
+    gap: 15px;
+    margin-top: 40px;
+}
+
+
+.contactAndAddress div {
+    display: flex;
+    flex-direction: row;
+    gap: 5px;
+
+}
+
+
+.homeDetails {
+    width: 149px;
+    height: 157px;
+    gap: 10px;
+
+}
+
+.homeDetails a {
+    text-decoration: none;
+    color: white;
+    line-height: 33px;
+}
+
+.aboutUsDetails {
+    width: 111px;
+    height: 125px;
+    gap: 10px;
+
+}
+
+.aboutUsDetails a {
+    text-decoration: none;
+    color: white;
+    line-height: 33px;
+}
+
+.socialMedia {
+    display: flex;
+    flex-direction: column;
+    width: 160px;
+    height: 80px;
+    gap: 3px;
+
+
+
+
+}
+
+.socialMediaIcons {
+    display: flex;
+    flex-direction: row;
+
+    width: 136px;
+    height: 36px;
+    gap: 10px;
+    color: black;
+
+}
+
+.socialMediaIcons i {
+    display: flex;
+    background-color: white;
+    width: 36px;
+    height: 36px;
+    border-radius: 5px;
+    justify-content: center;
+    align-items: center;
+}
+
+.copyright {
+    display: flex;
+    width: 1300px;
+    height: 38px;
+    gap: 10px;
+    border-top: 1px solid rgba(255, 255, 255, 0.7);
+    padding: 10px;
+    justify-content: center;
+    text-align: center;
+}

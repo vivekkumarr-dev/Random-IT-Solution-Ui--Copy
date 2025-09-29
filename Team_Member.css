@@ -1,0 +1,428 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+
+
+.navbar {
+    display: flex;
+    flex-wrap: wrap;
+    width: 1440px;
+    height: 95px;
+    justify-content: space-around;
+    align-items: center;
+    border: 1px solid black;
+}
+
+.navLeft {
+    display: flex;
+    flex-wrap: wrap;
+    height: 41px;
+
+    gap: 50px;
+    align-items: center;
+}
+
+.navLeft div a {
+    text-decoration: none;
+
+}
+
+.logo img {
+    width: 37px;
+    height: 35px;
+}
+
+
+
+.home a,
+.team a,
+.about a,
+.techPartner a,
+.ourProjects a,
+.ourServices a,
+.career a,
+.blog a {
+    color: black;
+}
+
+
+.navRight {
+    display: flex;
+    width: 127px;
+    height: 45px;
+    gap: 8px;
+    padding: 12px 24px 12px 24px;
+
+    align-items: center;
+    border-radius: 6px;
+
+    color: white;
+    background-color: #dc2316;
+}
+
+.teamfirst-section {
+  position: relative;
+  background-image: url("Assets/Rectangle42.png");
+  background-size: cover;
+  background-position: center;
+  color: white;
+  text-align: center;
+  padding: 50px 20px;
+  height: 324px;
+  width: 1440px;
+  opacity: 90%;
+}
+.teamfirst-section::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.75);
+  z-index: 0;
+}
+.teamfirst-section > * {
+  position: relative;
+  z-index: 1;
+}
+.teamfirst-section h1 {
+  font-weight: 600;
+  font-family: "Be Vietnam Pro", sans-serif;
+  font-size: 40px;
+  margin-top: 0;
+  margin-bottom: 24px;
+  line-height: 100%;
+  align-items: center;
+}
+.teamfirst-section p {
+  font-weight: 400;
+  font-family: "Be Vietnam Pro", sans-serif;
+  font-size: 18px;
+  line-height: 28px;
+  word-spacing: 1px;
+  max-width: 1299px;
+  margin-left: auto;
+  margin-right: auto;
+  white-space: normal;
+  height: 90px;
+}
+
+/* ========== Second Section ========== */
+.teamsecond-section {
+  display: flex;
+  align-items: flex-start;
+  max-width: 1300px;
+  margin: 40px auto;
+  padding: 15px;
+  gap: 23px;
+}
+
+.teamsecond-image img {
+  width: 615px;
+  height: 538px;
+  border: 1px solid #cacaca;
+  padding: 10px 11.58px 10px 11.58px;
+}
+
+.teamsecond-content {
+  flex: 1;
+}
+
+.teamsecond-content h4 {
+  color: #dc2316;
+  font-family: "Be Vietnam Pro", sans-serif;
+  font-size: 18px;
+  margin-bottom: 5px;
+  font-weight: 700;
+}
+
+.teamsecond-content h2 {
+  font-size: 40px;
+  font-family: "Be Vietnam Pro", sans-serif;
+  font-weight: 700;
+  line-height: 24px;
+  margin: 0 0 15px 0;
+}
+
+.teamsecond-content p {
+  font-size: 18px;
+  font-family: "Be Vietnam Pro", sans-serif;
+  line-height: 28px;
+  font-weight: 300;
+  color: #343434;
+}
+
+/* ========== Third Section ========== */
+.teamthird-section {
+  display: flex;
+  align-items: flex-start;
+  max-width: 1300px;
+  margin: 40px auto;
+  padding: 15px;
+  gap: 23px;
+}
+
+.teamthird-image img {
+  width: 615px;
+  height: 538px;
+  border: 1px solid #cacaca;
+  padding: 10px 11.58px 10px 11.58px;
+}
+
+.teamthird-content {
+  flex: 1;
+}
+
+.teamthird-content h4 {
+  color: #dc2316;
+  font-family: "Be Vietnam Pro", sans-serif;
+  font-size: 18px;
+  margin-bottom: 5px;
+  font-weight: 700;
+}
+
+.teamthird-content h2 {
+  font-size: 40px;
+  font-family: "Be Vietnam Pro", sans-serif;
+  font-weight: 700;
+  line-height: 24px;
+  margin: 0 0 15px 0;
+}
+
+.teamthird-content p {
+  font-size: 18px;
+  font-family: "Be Vietnam Pro", sans-serif;
+  line-height: 28px;
+  font-weight: 300;
+  color: #343434;
+}
+
+/* ========== Fourth Section ========== */
+
+.teamfourth-section{
+    width: 1420px;
+    height: 1136px;
+}
+ 
+.teamfourth-section h2 {
+  color: #dc2316;
+  font-size: 18px;
+  font-family: "Be Vietnam Pro", sans-serif;
+  font-weight: 700;
+  line-height: 24px;
+  width: 94px;
+  height: 24px;
+  margin-left: 70px;
+  margin-bottom: 0;
+}
+
+.teamfourth-section h1 {
+  font-size: 40px;
+  font-weight: 700;
+  font-family: "Be Vietnam Pro", sans-serif;
+  margin-left: 70px;
+  max-height: 34px;
+  margin-top: 3px;
+}
+
+.teamfourth-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 60px;
+  margin-left: 70px;
+  margin-top: 30px;
+  flex-wrap: wrap;
+}
+
+.teamfourth-member {
+  text-align: left;
+  width: 30%;
+  position: relative;
+}
+
+.teamfourth-photo {
+  border: 1px solid #191919;
+  padding: 5px;
+  width: 340px;
+  height: 411px;
+}
+
+.teamfourth-photo img {
+  width: 320px;
+  height: 391px;
+  padding: 10px;
+  display: block;
+  margin-left: 5px;
+  margin-top: 4.5px;
+}
+
+.teamfourth-info {
+  margin-top: 21px;
+  font-weight: 500;
+  font-family: "Be Vietnam Pro", sans-serif;
+  line-height: 24px;
+  height: 24px;
+}
+
+.teamfourth-info h3 {
+  font-size: 26px;
+  margin: 0;
+}
+
+.teamfourth-info p {
+  font-size: 18px;
+  color: #4e4e4e;
+  margin-top: 5px;
+}
+
+.teamfourth-icons {
+  position: absolute;
+  top: 40px;
+  right: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+}
+
+.teamfourth-icons img {
+  width: 20px;
+  height: 278px;
+  display: inline-block;
+  margin-left: 0px;
+}
+
+
+.footer {
+    display: flex;
+    align-items: center;
+    width: 1440px;
+    height: 450px;
+    background-color: rgba(25, 25, 25, 1);
+
+    margin-top: 70px;
+}
+
+.footerBrief {
+    display: flex;
+    flex-wrap: wrap;
+    width: 1300px;
+    height: 332px;
+
+    gap: 50px;
+    margin-left: 70px;
+    color: #ffffff;
+}
+
+
+.footerDetails {
+    display: flex;
+    width: 1300px;
+    height: 260px;
+    justify-content: space-between;
+
+}
+
+.footerLogoAndContact {
+    width: 373px;
+    height: 100%;
+
+}
+
+.footerLogo img {
+    width: 68.16px;
+    height: 66px;
+
+}
+
+.contactAndAddress {
+    display: flex;
+    flex-direction: column;
+    width: 304px;
+    height: 148px;
+
+    gap: 15px;
+    margin-top: 40px;
+}
+
+
+.contactAndAddress div {
+    display: flex;
+    flex-direction: row;
+    gap: 5px;
+
+}
+
+
+.homeDetails {
+    width: 149px;
+    height: 157px;
+    gap: 10px;
+
+}
+
+.homeDetails a {
+    text-decoration: none;
+    color: white;
+    line-height: 33px;
+}
+
+.aboutUsDetails {
+    width: 111px;
+    height: 125px;
+    gap: 10px;
+
+}
+
+.aboutUsDetails a {
+    text-decoration: none;
+    color: white;
+    line-height: 33px;
+}
+
+.socialMedia {
+    display: flex;
+    flex-direction: column;
+    width: 160px;
+    height: 80px;
+    gap: 3px;
+
+
+
+
+}
+
+.socialMediaIcons {
+    display: flex;
+    flex-direction: row;
+
+    width: 136px;
+    height: 36px;
+    gap: 10px;
+    color: black;
+
+}
+
+.socialMediaIcons i {
+    display: flex;
+    background-color: white;
+    width: 36px;
+    height: 36px;
+    border-radius: 5px;
+    justify-content: center;
+    align-items: center;
+}
+
+.copyright {
+    display: flex;
+    width: 1300px;
+    height: 38px;
+    gap: 10px;
+    border-top: 1px solid rgba(255, 255, 255, 0.7);
+    padding: 10px;
+    justify-content: center;
+    text-align: center;
+}
